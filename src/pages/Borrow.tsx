@@ -13,8 +13,8 @@ export default function Borrow() {
   const [successMessage, setSuccessMessage] = useState('')
   const [page, setPage] = useState(1)
   const [limit] = useState(5)
-  const [search, setSearch] = useState('')
-  const [filters, setFilters] = useState({
+  const [search] = useState('')
+  const [filters] = useState({
     member: '',
     book: '',
     status: ''

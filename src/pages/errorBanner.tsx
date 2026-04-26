@@ -1,5 +1,3 @@
-import React from 'react'
-
 type Variant = 'error' | 'warning' | 'info' | 'success'
 
 type Props = {

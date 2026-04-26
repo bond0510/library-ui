@@ -65,7 +65,7 @@ export default function Books() {
   }
 
   const resetForm = () => {
-    setForm({ id: 0, title: '', author: '', isbn: '', copies: 0 })
+    setForm({  title: '', author: '', isbn: '', total_copies: 0 })
     setIsEdit(false)
   }
 
